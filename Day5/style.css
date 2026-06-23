@@ -1,0 +1,22 @@
+/* universal */
+* {
+    color: rgba(255, 0, 0, 0.599);
+}
+
+
+/* element and group */
+h1,
+p{
+    color: rgba(128, 128, 128, 0.651);
+   
+
+
+/*id*/
+h1#s{
+    color: green;
+}
+
+
+h1#r{
+    color: lightblue;
+}

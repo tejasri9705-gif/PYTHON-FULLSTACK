@@ -1,0 +1,32 @@
+body {
+  background-color: rgb(164, 110, 214);
+}
+
+div.section1 {
+  background-color: aqua;
+  color: white;
+}
+div.section2 {
+  background-color: yellow;
+  color: red;
+}
+
+h1#s {
+  color:greenyellow;
+}
+
+h1,
+p {
+  background-color: black;
+  color: white;
+}
+
+h2#r {
+  color:antiquewhite;
+}
+
+h2,
+p {
+  background-color:firebrick ;
+  color: white;
+}

@@ -1,0 +1,28 @@
+<html>
+  <head>
+    <title>selector</title>
+    <style>
+      /*general sibiling*/
+      h1 ~ p {
+        color: red;
+      }
+
+      /* adjacent sibiling*/
+      h1 + p {
+        color: blue;
+      }
+
+      #p2,
+      #p3 {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>This is Teju</h1>
+    <p>this is para1</p>
+    <p id="p2">this is para2</p>
+    <p id="p3">this is para3</p>
+    <p>this is para4</p>
+  </body>
+</html>
